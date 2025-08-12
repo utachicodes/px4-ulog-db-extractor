@@ -1,0 +1,18 @@
+ulog_file_path: "path/to/your/file.ulg"
+
+topics:
+  - ulog_name: vehicle_gps_position
+    db_table: gps_positions
+    fields: [timestamp, lat, lon, alt, satellites_used, fix_type]
+
+  - ulog_name: vehicle_local_position
+    db_table: local_positions
+    fields: [timestamp, x, y, z, vx, vy, vz, heading]
+
+  - ulog_name: vehicle_attitude
+    db_table: attitudes
+    fields: [timestamp, roll, pitch, yaw]
+
+  - ulog_name: vehicle_status
+    db_table: statuses
+    fields: [timestamp, arming_state, nav_state, failsafe]

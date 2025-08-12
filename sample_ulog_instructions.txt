@@ -1,0 +1,9 @@
+How to get a sample .ulg file for testing:
+
+1. Visit https://logs.px4.io
+2. Click "Browse Logs" or "Upload" to find sample flight logs or upload one from your vehicle.
+3. Download a .ulg file to your local machine.
+4. Place the .ulg file in this repo folder (or anywhere) and update `config/topics.yaml` -> `ulog_file_path` with the file path.
+5. Run `python extract_px4_data.py` to test extraction.
+
+Note: This repository does not include real .ulg binary logs due to size and format constraints.
